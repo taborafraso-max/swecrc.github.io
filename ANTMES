@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sustainable Water, Energy & Climate Research Consortium</title>
+  <meta name="description" content="Research and consultancy in water & wastewater treatment, bioenergy, carbon capture, climate response technologies, and biomass valorization." />
+  <style>
+    body {font-family: Arial, Helvetica, sans-serif; margin:0; line-height:1.6; color:#1f2933;}
+    header {background:#0f766e; color:#fff; padding:40px 20px;}
+    header h1 {margin:0; font-size:2.2rem;}
+    header p {max-width:900px; font-size:1.05rem;}
+    nav {background:#134e4a; padding:10px 20px; position:sticky; top:0;}
+    nav a {color:#e6fffa; margin-right:15px; text-decoration:none; font-weight:600;}
+    section {padding:50px 20px; max-width:1100px; margin:auto;}
+    h2 {color:#0f766e; margin-bottom:20px;}
+    .grid {display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:25px;}
+    .card {background:#f8fafc; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.06);}    
+    footer {background:#0f172a; color:#e5e7eb; padding:30px 20px; text-align:center;}
+    footer a {color:#67e8f9; text-decoration:none;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sustainable Water, Energy & Climate Research Consortium (SWECRC)</h1>
+  <p>
+    An interdisciplinary research and consultancy platform delivering advanced solutions in water and wastewater treatment, bioenergy, carbon capture, climate response technologies, and circular bioeconomy.
+  </p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#research">Research Areas</a>
+  <a href="#services">Consultancy</a>
+  <a href="#team">Expert Team</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    SWECRC brings together academic researchers and industry-focused experts to address global challenges related to water security, sustainable energy, waste management, and climate change. The consortium integrates fundamental science with applied engineering to deliver scalable, cost-effective, and environmentally responsible solutions.
+  </p>
+</section>
+
+<section id="research">
+  <h2>Research Focus Areas</h2>
+  <div class="grid">
+    <div class="card">Water & Wastewater Treatment Technologies</div>
+    <div class="card">Biohydrogen & Biomethane Production</div>
+    <div class="card">Green Energy & Circular Economy</div>
+    <div class="card">Carbon Capture & Climate Response Technologies</div>
+    <div class="card">Bioelectrochemical Systems</div>
+    <div class="card">Heavy Metal, Organic & Aromatic Pollutant Removal by Adsorption</div>
+    <div class="card">Biorheology & Wastewater Rheology and Process Performance</div>
+    <div class="card">Microwave, Ultrasonic & Advanced Oxidation Pretreatment Technologies</div>
+    <div class="card">Biomass Valorization & Resource Recovery</div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Consultancy & Professional Services</h2>
+  <ul>
+    <li>Process design, optimization, and scale-up</li>
+    <li>Pilot-scale studies and technology validation</li>
+    <li>Feasibility studies and techno-economic analysis</li>
+    <li>Environmental impact assessment and life-cycle analysis</li>
+    <li>Carbon management and climate mitigation strategies</li>
+    <li>Customized training and capacity building programs</li>
+  </ul>
+</section>
+
+<section id="team">
+  <h2>Expert & Research Team</h2>
+  <div class="grid">
+    <div class="card">
+      <strong>Associate Professor Anteneh Mesfin Yeneneh</strong><br/>
+      Water & Wastewater Treatment, Bioenergy, Carbon Capture, Biomass Valorization
+    </div>
+    <div class="card">
+      <strong>Associate Professor Tahereh Jafary</strong><br/>
+      Environmental Engineering, Advanced Treatment Processes
+    </div>
+    <div class="card">
+      <strong>Dr Thirumalai Kumar</strong><br/>
+      Bioelectrochemical Systems, Sustainable Energy Technologies
+    </div>
+    <div class="card">
+      <strong>Dr Faisal Al Marzouqi</strong><br/>
+      Carbon Management, Climate Response & Industrial Sustainability
+    </div>
+    <div class="card">
+      <strong>Dr Muna Al Hinai</strong><br/>
+      Environmental Chemistry, Water Quality & Pollution Control
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact & Collaboration</h2>
+  <p>
+    We welcome collaboration opportunities with universities, industry partners, government agencies, and funding bodies.
+  </p>
+  <p>
+    <strong>Email:</strong> contact@swecrc.github.io (placeholder)<br/>
+    <strong>Location:</strong> Middle East & International Collaborations
+  </p>
+</section>
+
+<footer>
+  <p>
+    © 2026 Sustainable Water, Energy & Climate Research Consortium (SWECRC)<br/>
+    Built using open-source technologies | Recommended free hosting: GitHub Pages
+  </p>
+</footer>
+
+</body>
+</html>
